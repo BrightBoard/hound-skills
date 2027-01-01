@@ -1,0 +1,24 @@
+{
+  "name": "hound-pack",
+  "version": "1.0.0",
+  "description": "Hound Pack by BrightBoard: 10 founder skills + 9 hosted remote MCP servers for domains, grants, US/Nordic tax, US visas, tech events, contracts, fundraising, sales deliverability, and runway.",
+  "author": {
+    "name": "BrightBoard AS",
+    "url": "https://houndpack.dev"
+  },
+  "homepage": "https://houndpack.dev",
+  "repository": "https://github.com/BrightBoard/hound-skills",
+  "license": "MIT",
+  "keywords": [
+    "hound-pack",
+    "domain-hound",
+    "grant-hound",
+    "tax-hound",
+    "visa-hound",
+    "contract-hound",
+    "raise-hound",
+    "sales-hound",
+    "runway-hound",
+    "rightroom"
+  ]
+}

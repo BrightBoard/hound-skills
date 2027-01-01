@@ -1,0 +1,40 @@
+{
+  "mcpServers": {
+    "domain-hound": {
+      "type": "http",
+      "url": "https://mcp.domainhound.dev/mcp"
+    },
+    "grant-hound": {
+      "type": "http",
+      "url": "https://mcp.granthound.dev/mcp"
+    },
+    "tax-hound": {
+      "type": "http",
+      "url": "https://mcp.taxhound.dev/mcp"
+    },
+    "visa-hound": {
+      "type": "http",
+      "url": "https://mcp.visahound.dev/mcp"
+    },
+    "rightroom": {
+      "type": "http",
+      "url": "https://mcp.rightroom.me/mcp"
+    },
+    "contract-hound": {
+      "type": "http",
+      "url": "https://mcp.contracthound.dev/mcp"
+    },
+    "raise-hound": {
+      "type": "http",
+      "url": "https://mcp.raisehound.dev/mcp"
+    },
+    "sales-hound": {
+      "type": "http",
+      "url": "https://mcp.saleshound.dev/mcp"
+    },
+    "runway-hound": {
+      "type": "http",
+      "url": "https://mcp.runwayhound.dev/mcp"
+    }
+  }
+}
